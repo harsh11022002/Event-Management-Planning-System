@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>1</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">5f1d60b3834f2210ff83f7b6feaad3d5</sp_column>
+        <sp_widget display_value="Feedback Dashboard">d79ce073834f2210ff83f7b6feaad36d</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 18:52:55</sys_created_on>
+        <sys_id>832d6c33834f2210ff83f7b6feaad358</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Event Management &amp;amp; Planning System" source="x_1790199_event_ma">213dc55f83032210ff83f7b6feaad365</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Event Management &amp;amp; Planning System">213dc55f83032210ff83f7b6feaad365</sys_scope>
+        <sys_update_name>sp_instance_832d6c33834f2210ff83f7b6feaad358</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 18:52:55</sys_updated_on>
+        <title/>
+        <url/>
+        <widget_parameters/>
+    </sp_instance>
+    <sys_translated_text action="delete_multiple" query="documentkey=832d6c33834f2210ff83f7b6feaad358"/>
+</record_update>

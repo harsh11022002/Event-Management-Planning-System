@@ -4,13 +4,13 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>0be7ed9f83832210ff83f7b6feaad360</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>8499036f83472210ff83f7b6feaad3d9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>assigned_to</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>8fe7ed9f83832210ff83f7b6feaad360</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>0c99036f83472210ff83f7b6feaad3d9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,83 +32,111 @@
             <element>venue_name</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>07e7ed9f83832210ff83f7b6feaad361</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>8099036f83472210ff83f7b6feaad3da</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>event_id</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>0899036f83472210ff83f7b6feaad3da</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>location</element>
-            <position>3</position>
+            <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>8be7ed9f83832210ff83f7b6feaad361</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>8c99036f83472210ff83f7b6feaad3da</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>capacity</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>03e7ed9f83832210ff83f7b6feaad362</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>0499036f83472210ff83f7b6feaad3db</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>contact_person</element>
-            <position>5</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>87e7ed9f83832210ff83f7b6feaad362</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>8899036f83472210ff83f7b6feaad3db</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>contact_number</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>0fe7ed9f83832210ff83f7b6feaad362</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>0099036f83472210ff83f7b6feaad3dc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>8499036f83472210ff83f7b6feaad3dc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>7</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-04 09:52:39</sys_created_on>
-            <sys_id>83e7ed9f83832210ff83f7b6feaad363</sys_id>
+            <sys_created_on>2025-08-05 11:37:44</sys_created_on>
+            <sys_id>0c99036f83472210ff83f7b6feaad3dc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Venue Details:" display_value="Venue Details:" name="x_1790199_event_ma_venue" sys_domain="global" view="Default view">ac57a1db83832210ff83f7b6feaad35e</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-04 09:52:39</sys_updated_on>
+            <sys_updated_on>2025-08-05 11:37:44</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
